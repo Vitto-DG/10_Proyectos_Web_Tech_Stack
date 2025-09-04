@@ -1,0 +1,6 @@
+
+
+1 - Agregar boton o funcion de resetear a cero los sliders
+2 - Opcion para guardar muestras de color
+3 - opcion para tomar referencia de color
+4 - Exportar paleta

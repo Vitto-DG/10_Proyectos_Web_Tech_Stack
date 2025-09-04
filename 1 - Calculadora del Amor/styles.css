@@ -1,0 +1,173 @@
+/* Primero va a configurar el Body. Todo lo que al principio, es blanco */
+body {
+  font-family: 'Arial', sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background-color: #ffe0e9;
+}
+
+/* QUe pasa en el body?
+font-family: 'Arial', sans-serif;
+
+Define la tipografía del texto en la página.
+
+Usará Arial como primera opción.
+
+Si el navegador no la encuentra, usará cualquier tipografía de la categoría sans-serif (sin remates).
+
+display: flex;
+
+Convierte el <body> en un contenedor flexbox, lo que permite organizar sus elementos internos con mucha flexibilidad.
+
+align-items: center;
+
+En un contenedor flex, esto alinea los elementos verticalmente al centro (en el eje cruzado).
+
+justify-content: center;
+
+Alinea los elementos horizontalmente al centro (en el eje principal).
+
+height: 100vh;
+
+Hace que el <body> tenga una altura igual al 100% de la ventana del navegador (viewport height).
+
+1vh equivale al 1% de la altura de la pantalla visible.
+*/
+
+/* a continuacion, el contenedor.
+asi que con selector de clase */
+.container {
+  text-align: center;
+  background-color: #ffafd2;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Que pasa con el container?
+text-align: center;
+
+Centra horizontalmente el contenido de texto (y elementos inline) que estén dentro del contenedor.
+
+background-color: #ffafd2;
+
+Pinta el fondo del contenedor de color rosado (código hexadecimal).
+
+padding: 40px;
+
+Añade un espaciado interno de 40 píxeles en todos los lados (arriba, derecha, abajo, izquierda).
+
+Esto evita que el contenido quede pegado a los bordes.
+
+border-radius: 20px;
+
+Redondea las esquinas del contenedor con un radio de 20 píxeles.
+
+Cuanto más alto el valor, más redondas serán (con valores grandes hasta parecen un círculo/óvalo).
+
+box-shadow: 0 0 10px rgba(0,0,0,0.1);
+
+Agrega una sombra exterior.
+
+0 0 → no hay desplazamiento en X ni en Y (la sombra está centrada detrás del elemento).
+
+10px → desenfoque de la sombra.
+
+rgba(0,0,0,0.1) → color negro con opacidad del 10%, lo que da un efecto suave.
+*/
+
+/* ahora inputs y botones */
+input, button {
+  padding: 10px 15px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 10px;
+  outline: none;
+}
+
+/* Que pasa con inputs y botones ?
+input, button { ... }
+
+Significa que los estilos se aplican tanto a todos los <input> como a los <button> en la página.
+
+padding: 10px 15px;
+
+Agrega espacio interno al contenido.
+
+10px arriba y abajo.
+
+15px a izquierda y derecha.
+
+Así, el texto dentro de inputs y botones queda con más aire y se ven más cómodos para usar.
+
+margin: 10px 0;
+
+Espacio externo de 10 píxeles arriba y abajo.
+
+0 a los lados.
+
+Sirve para que cada campo/botón tenga separación vertical entre sí.
+
+border: none;
+
+Quita el borde por defecto que suelen traer inputs y botones.
+
+border-radius: 10px;
+
+Redondea las esquinas de inputs y botones con un radio de 10 píxeles.
+
+Da un estilo más moderno y suave.
+
+outline: none;
+
+Elimina el resaltado de borde azul (o del color que use el navegador) que aparece cuando haces clic en el input o botón.
+
+⚠️ Ojo: a nivel de accesibilidad, puede ser un problema porque personas que navegan con teclado necesitan esa marca para saber dónde está el foco. Lo recomendable es reemplazarlo por un estilo personalizado en vez de quitarlo totalmente.
+
+
+*/
+
+/* Detalles en botones */
+button {
+  background-color: #ff6b95;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #ff3c6e;
+}
+
+/* Que pasa con el boton?
+background-color: #ff6b95;
+
+Pinta el fondo del botón con un rosa fuerte.
+
+color: white;
+
+Cambia el color del texto dentro del botón a blanco.
+
+cursor: pointer;
+
+Cuando pasás el mouse encima, el cursor cambia a la manito, indicando que es clickeable.
+
+transition: background-color 0.3s;
+
+Hace que los cambios en el color de fondo ocurran de forma suave y gradual en 0.3 segundos, en lugar de ser inmediatos.
+
+Bloque 2 → button:hover { ... }
+:hover es un pseudo-clase que aplica estilos cuando el puntero del mouse está sobre el botón.
+
+background-color: #ff3c6e; → cambia el fondo a un rosa más intenso al pasar el mouse.
+
+Gracias a la transition, este cambio es animado y no brusco.
+*/
+
+/* Estilado de Resultado con id*/
+#result {
+  font-size: 24px;
+  margin-top: 20px;
+}

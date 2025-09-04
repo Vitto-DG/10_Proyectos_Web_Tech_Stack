@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculadora BMI</title>
+</head>
+<body>
+  <h1>Calculadora BMI</h1>
+
+   <div class="activity-group">
+      <!-- <label>Tipo de actividad:</label> -->
+      <input type="radio" name="activity" value="sedentario" checked> No entreno
+      <input type="radio" name="activity" value="musculo"> Entreno fuerza / musculación
+      <input type="radio" name="activity" value="cardio"> Entreno cardio
+    </div>
+
+  <label>Peso (kg): <input type="number" id="weight"></label><br>
+  <label>Altura (cm): <input type="number" id="height"></label><br>
+  <button onClick="calculateBMI()">Calcular</button>
+  <p id="result"></p>
+
+  <hr>
+  <h2>Selecciona tu plan</h2>
+  <button onClick="loadScript('script.js')">Plan Simple</button>
+  <button onClick="loadScript('script-pro.js')">Plan Pro</button>
+
+  <script>
+    let scriptLoeaded = null;
+
+    function loadScript(file) {
+      // Si hay un script cargado, lo sacamos
+      if (scriptLoaded) {
+        document.body.removeChild(scriptLoaded);
+        scriptLoaded = null;
+      }
+
+      // Creamos un nuevo <script>
+        const script = document.createElement("script");
+        script.src = file;
+        script.onLoad = () => console.log(file + " cargado correctamente");
+        document.body.appendChild(script);
+
+        scriptLoaded = script;
+      }
+  </script>
+
+</body>
+</html>

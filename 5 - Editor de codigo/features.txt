@@ -1,0 +1,5 @@
+Editor de codigo
+
+1 - que el area del texto ocupe toda la pantalla
+2 - que cada linea tenga su numero a la izquierda
+3 -
